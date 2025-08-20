@@ -1,7 +1,3 @@
-
-
-
-
-users = ("Bob","Tom","ken")
+users = ("Bob", "Tom", "ken")
 
 print(users)
